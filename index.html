@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Seyara | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="logo">LOGO</div>
+  <div class="brand">SEYARA</div>
+</div>
+
+<div class="nav">
+  <a href="index.html">Home</a>
+  <a href="sedans.html">Sedans</a>
+  <a href="suvs.html">SUVs</a>
+  <a href="luxury.html">Luxury</a>
+</div>
+
+<div class="hero">
+  <img src="home.jpg">
+</div>
+
+<div class="cars">
+
+  <div class="car-box" onclick="goPage('sedans.html')">
+    <img id="sedan-img">
+    <h3>Sedans</h3>
+    <p>Balanced performance and everyday comfort. Sedans offer sleek design, fuel efficiency, and smooth handling.</p>
+  </div>
+
+  <div class="car-box" onclick="goPage('suvs.html')">
+    <img id="suv-img">
+    <h3>SUVs</h3>
+    <p>Spacious and versatile. SUVs provide power, safety, and flexibility for families and adventure.</p>
+  </div>
+
+  <div class="car-box" onclick="goPage('luxury.html')">
+    <img id="luxury-img">
+    <h3>Luxury</h3>
+    <p>Premium comfort and innovation. Luxury vehicles deliver top-tier technology and elite driving experience.</p>
+  </div>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
