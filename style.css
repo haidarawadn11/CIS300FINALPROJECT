@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f2f2f2;
+}
+
+/* CENTER */
+.topbar, .nav, .hero, .cars, .info {
+  max-width: 1100px;
+  margin: 15px auto;
+  background: white;
+}
+
+/* TOP */
+.topbar {
+  display: flex;
+  align-items: center;
+  border: 2px solid black;
+  padding: 10px;
+}
+
+.logo {
+  width: 60px;
+  height: 30px;
+  border: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand {
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-around;
+  border: 2px solid black;
+  padding: 10px;
+}
+
+/* HERO */
+.hero {
+  height: 200px;
+  border: 2px solid black;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* HOME BOXES */
+.cars {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  border: 2px solid black;
+}
+
+.car-box {
+  flex: 1;
+  border: 2px solid black;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.car-box img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.car-box:hover {
+  transform: scale(1.05);
+}
+
+/* SEDAN PAGE CARS */
+.car-row {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border: 2px solid black;
+}
+
+.car {
+  flex: 1;
+  height: 180px;
+  border: 2px solid black;
+  padding: 5px;
+}
+
+.car img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* INFO */
+.info {
+  border: 2px solid black;
+  padding: 15px;
+}
