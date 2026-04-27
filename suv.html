@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SUVs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="suv">
+
+<div class="topbar">
+  <div class="logo-box">LOGO</div>
+  <div class="brand">SEYARA</div>
+</div>
+
+<div class="nav">
+  <a href="index.html">Home</a>
+  <a href="sedans.html">Sedans</a>
+  <a href="suv.html">SUVs</a>
+  <a href="luxury.html">Luxury</a>
+</div>
+
+<div class="hero">
+  <img src="home.jpg">
+</div>
+
+<div class="slider">
+
+  <button onclick="prev()">❮</button>
+
+  <div class="track" id="track">
+    <div class="car" onclick="show(0)"><img src="2026-glc.jpg"></div>
+    <div class="car" onclick="show(1)"><img src="2026-gle.jpg"></div>
+    <div class="car" onclick="show(2)"><img src="2026-gls.jpg"></div>
+  </div>
+
+  <button onclick="next()">❯</button>
+</div>
+
+<div class="info">
+  <h2 id="name">Click an SUV</h2>
+  <p id="desc"></p>
+  <button id="moreBtn" style="display:none;">More</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,35 +1,24 @@
 body {
   margin: 0;
   font-family: Arial;
-  background: #f2f2f2;
 }
 
-/* CENTER */
-.topbar, .nav, .hero, .cars, .info {
-  max-width: 1100px;
-  margin: 15px auto;
-  background: white;
-}
-
-/* TOP */
+/* TOP BAR */
 .topbar {
   display: flex;
   align-items: center;
-  border: 2px solid black;
   padding: 10px;
+  border-bottom: 2px solid black;
 }
 
-.logo {
-  width: 60px;
-  height: 30px;
+.logo-box {
   border: 2px solid black;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  padding: 8px;
+  margin-right: 10px;
 }
 
 .brand {
-  margin-left: 10px;
+  font-size: 20px;
   font-weight: bold;
 }
 
@@ -37,15 +26,21 @@ body {
 .nav {
   display: flex;
   justify-content: space-around;
-  border: 2px solid black;
   padding: 10px;
+  border-bottom: 2px solid black;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
 }
 
 /* HERO */
 .hero {
-  height: 200px;
-  border: 2px solid black;
+  height: 160px;
   overflow: hidden;
+  border-bottom: 2px solid black;
 }
 
 .hero img {
@@ -54,56 +49,42 @@ body {
   object-fit: cover;
 }
 
-/* HOME BOXES */
-.cars {
+/* SLIDER */
+.slider {
   display: flex;
-  gap: 15px;
-  padding: 15px;
-  border: 2px solid black;
+  align-items: center;
+  border-bottom: 2px solid black;
+  overflow: hidden;
 }
 
-.car-box {
-  flex: 1;
-  border: 2px solid black;
-  padding: 10px;
-  text-align: center;
-  cursor: pointer;
-}
-
-.car-box img {
+.track {
+  display: flex;
+  transition: transform 0.4s ease;
   width: 100%;
-  height: 150px;
-  object-fit: contain;
-}
-
-.car-box:hover {
-  transform: scale(1.05);
-}
-
-/* SEDAN PAGE CARS */
-.car-row {
-  display: flex;
-  gap: 10px;
-  padding: 10px;
-  border: 2px solid black;
 }
 
 .car {
-  flex: 1;
-  height: 180px;
-  border: 2px solid black;
-  padding: 5px;
+  flex: 0 0 33.33%;
+  border-right: 1px solid black;
+  cursor: pointer;
 }
 
 .car img {
   width: 100%;
-  height: 100%;
-  object-fit: contain;
-  cursor: pointer;
+  height: 160px;
+  object-fit: cover;
 }
 
 /* INFO */
 .info {
-  border: 2px solid black;
   padding: 15px;
+  border-bottom: 2px solid black;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
 }

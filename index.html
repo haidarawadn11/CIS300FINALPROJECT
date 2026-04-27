@@ -1,52 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Seyara | Home</title>
+  <title>Home</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body data-page="home">
 
 <div class="topbar">
-  <div class="logo">LOGO</div>
+  <div class="logo-box">LOGO</div>
   <div class="brand">SEYARA</div>
 </div>
 
 <div class="nav">
   <a href="index.html">Home</a>
   <a href="sedans.html">Sedans</a>
-  <a href="suvs.html">SUVs</a>
+  <a href="suv.html">SUVs</a>
   <a href="luxury.html">Luxury</a>
 </div>
 
+<!-- HERO -->
 <div class="hero">
   <img src="home.jpg">
 </div>
 
-<div class="cars">
+<!-- CATEGORY SLIDER -->
+<div class="slider">
 
-  <div class="car-box" onclick="goPage('sedans.html')">
-    <img id="sedan-img">
-    <h3>Sedans</h3>
-    <p>Balanced performance and everyday comfort. Sedans offer sleek design, fuel efficiency, and smooth handling.</p>
+  <button onclick="prev()">❮</button>
+
+  <div class="track" id="track">
+
+    <div class="car" onclick="selectCategory(0)">
+      <img src="2026-cla.jpg">
+    </div>
+
+    <div class="car" onclick="selectCategory(1)">
+      <img src="2026-glc.jpg">
+    </div>
+
+    <div class="car" onclick="selectCategory(2)">
+      <img src="2026-sclass.jpg">
+    </div>
+
   </div>
 
-  <div class="car-box" onclick="goPage('suvs.html')">
-    <img id="suv-img">
-    <h3>SUVs</h3>
-    <p>Spacious and versatile. SUVs provide power, safety, and flexibility for families and adventure.</p>
-  </div>
-
-  <div class="car-box" onclick="goPage('luxury.html')">
-    <img id="luxury-img">
-    <h3>Luxury</h3>
-    <p>Premium comfort and innovation. Luxury vehicles deliver top-tier technology and elite driving experience.</p>
-  </div>
-
+  <button onclick="next()">❯</button>
 </div>
 
-<script src="index.js"></script>
+<!-- INFO -->
+<div class="info">
+  <h2 id="name">Select a category</h2>
+  <p id="desc">Choose Sedans, SUVs, or Luxury.</p>
 
+  <button id="moreBtn" style="display:none;">More</button>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
