@@ -1,33 +1,57 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Home</title>
+  <title>Home | Seyara</title>
+
+  <!-- META TAGS (REQUIRED) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxury Mercedes-Benz inspired car showcase website">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body data-page="home">
 
-<div class="topbar">
-  <div class="logo-box">LOGO</div>
-  <div class="brand">SEYARA</div>
+<!-- HEADER -->
+<header>
+
+  <div class="topbar">
+    <div class="logo-box">LOGO</div>
+    <div class="brand">SEYARA</div>
+  </div>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="sedans.html">Sedans</a>
+    <a href="suv.html">SUVs</a>
+    <a href="luxury.html">Luxury</a>
+  </div>
+
+</header>
+
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <!-- HERO -->
+  <div class="hero">
+    <img src="home.jpg">
+  </div>
+
+
+  <!-- YOUTUBE VIDEO -->
+<div class="info">
+  <h2>Featured Mercedes-Benz Experience</h2>
+
+  <video width="100%" height="400" controls>
+    <source src="mercedes.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
 </div>
 
-<div class="nav">
-  <a href="index.html">Home</a>
-  <a href="sedans.html">Sedans</a>
-  <a href="suv.html">SUVs</a>
-  <a href="luxury.html">Luxury</a>
-</div>
-
-<!-- HERO -->
-<div class="hero">
-  <img src="home.jpg">
-</div>
-
-<!-- CATEGORY SLIDER -->
-<div class="slider">
-
-  <button onclick="prev()">❮</button>
+  <div class="slider">
 
   <div class="track" id="track">
 
@@ -45,16 +69,98 @@
 
   </div>
 
-  <button onclick="next()">❯</button>
 </div>
 
-<!-- INFO -->
-<div class="info">
-  <h2 id="name">Select a category</h2>
-  <p id="desc">Choose Sedans, SUVs, or Luxury.</p>
 
-  <button id="moreBtn" style="display:none;">More</button>
-</div>
+  <!-- INFO SECTION -->
+  <div class="info">
+    <h2 id="name">Select a category</h2>
+    <p id="desc">Choose Sedans, SUVs, or Luxury.</p>
+    <button id="moreBtn" style="display:none;">More</button>
+  </div>
+
+
+  <!-- FORM (4 FIELDS REQUIRED) -->
+  <div class="info">
+    <h2>Help Us Improve</h2>
+    <p>What vehicles would you like to see more of?</p>
+
+    <form action="#">
+
+      <label>Name:</label><br>
+      <input type="text" name="name"><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" name="email"><br><br>
+
+      <label>Choose Category:</label><br>
+      <label><input type="radio" name="choice"> Sedans</label><br>
+      <label><input type="radio" name="choice"> SUVs</label><br>
+      <label><input type="radio" name="choice"> Luxury</label><br>
+      <label><input type="radio" name="choice"> All of the above</label><br><br>
+
+      <label>Budget Range:</label><br>
+      <select name="budget">
+        <option>$30k - $50k</option>
+        <option>$50k - $80k</option>
+        <option>$80k+</option>
+      </select><br><br>
+
+      <button type="submit">Submit</button>
+
+    </form>
+  </div>
+
+
+  <!-- TABLE -->
+  <div class="info">
+    <h2>Vehicle Comparison</h2>
+
+    <table border="1" width="100%">
+      <tr>
+        <th>Model</th>
+        <th>Type</th>
+        <th>Starting Price</th>
+      </tr>
+
+      <tr>
+        <td>CLA-Class</td>
+        <td>Sedan</td>
+        <td>$40,000</td>
+      </tr>
+
+      <tr>
+        <td>GLC</td>
+        <td>SUV</td>
+        <td>$48,000</td>
+      </tr>
+
+      <tr>
+        <td>EQS</td>
+        <td>Luxury Electric</td>
+        <td>$105,000</td>
+      </tr>
+    </table>
+  </div>
+
+
+  <!-- EXTERNAL LINK -->
+  <div class="info">
+    <h2>Official Mercedes-Benz Website</h2>
+
+    <a href="https://www.mbusa.com/en/home" target="_blank">
+      Go to Mercedes-Benz USA
+    </a>
+  </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 Seyara | Luxury Automotive Showcase</p>
+</footer>
+
 
 <script src="script.js"></script>
 </body>

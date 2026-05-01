@@ -93,14 +93,3 @@ function selectCategory(i) {
   show(i);
 }
 
-function next() {
-  const track = document.getElementById("track");
-  if (index < pages[page].length - 3) index++;
-  track.style.transform = `translateX(-${index * 33.33}%)`;
-}
-
-function prev() {
-  const track = document.getElementById("track");
-  if (index > 0) index--;
-  track.style.transform = `translateX(-${index * 33.33}%)`;
-}
